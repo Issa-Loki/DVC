@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Davao Vision Colleges, Inc. — Official</title>
+<meta content="Davao Vision Colleges — Moving Towards Excellence. Contact details, featured posts, and gallery." name="description"/>
+<style>
+    :root{
+      --blue-900:#032d5b; --blue-700:#0d4f8b; --blue-500:#1e90ff; --muted:#9fb0c9; --card:#f6fbff;
+      --glass: rgba(255,255,255,0.04); --radius:12px; --maxw:1100px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--blue-900),#05366f);color:#04223d;line-height:1.45}
+    .wrap{max-width:var(--maxw);margin:28px auto;padding:18px}
+
+    header{display:flex;align-items:center;gap:16px;padding:14px;border-radius:14px;background:linear-gradient(90deg,var(--blue-700),var(--blue-500));color:white}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:84px;height:84px;border-radius:50%;background:#fff;padding:6px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+    .logo img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+    .title{font-size:20px;font-weight:700}
+    .subtitle{font-size:13px;opacity:0.95}
+
+    nav{margin-left:auto;display:flex;gap:10px}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:600}
+    nav a:hover{background:rgba(255,255,255,0.08)}
+
+    main{display:grid;grid-template-columns:320px 1fr;gap:18px;margin-top:18px}
+
+    /* left column — profile box */
+    .profile{background:rgba(255,255,255,0.06);padding:18px;border-radius:12px;color:white}
+    .profile h3{margin:8px 0 4px}
+    .profile p{margin:6px 0;color:var(--muted)}
+    .contact{margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,0.06)}
+    .contact .item{display:flex;gap:10px;align-items:flex-start;margin:8px 0}
+    .contact .item b{min-width:90px;display:inline-block}
+    .badge{display:inline-block;padding:6px 8px;border-radius:8px;background:rgba(255,255,255,0.08);font-weight:700}
+
+    /* right column */
+    .card{background:white;border-radius:12px;padding:16px}
+    .featured{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .post{border-radius:10px;overflow:hidden;border:1px solid #e6eefb}
+    .post .meta{padding:10px;background:linear-gradient(90deg,#f7fbff,#eef7ff)}
+    .post .thumb{height:180px;background:#cfe6ff;display:flex;align-items:center;justify-content:center;color:#044}
+
+    .card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+/* Gallery container for right column */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+/* Image styling */
+.gallery img {
+  width: 60%; /* images occupy 60% of the right column */
+  height: auto; /* keeps original proportions */
+  border-radius: 10px;
+  border: 2px solid #e6eefb;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect for subtle depth */
+.gallery img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Featured post layout reference */
+.featured {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.post {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e6eefb;
+}
+
+.post .meta {
+  padding: 10px;
+  background: linear-gradient(90deg, #f7fbff, #eef7ff);
+}
+
+.post .thumb {
+  height: 180px;
+  background: #cfe6ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #044;
+}
+
+/* Responsive adjustment for smaller screens */
+@media (max-width: 768px) {
+  .gallery img {
+    width: 100%;
+  }
+}
+
+
+    footer{margin-top:18px;color:#e9f6ff;display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:10px}
+
+    /* responsive */
+    @media (max-width:980px){
+      main{grid-template-columns:1fr;}
+      .featured{grid-template-columns:1fr}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      .logo{width:64px;height:64px}
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand">
+<div class="logo"><img alt="Davao Vision Colleges logo" src="Images\dvclogo.jpg"/></div>
+<div>
+<div class="title">Davao Vision Colleges, Inc.</div>
+<div class="subtitle">Moving Towards Excellence • School</div>
+<div style="font-size:12px;opacity:0.9;margin-top:6px">7.5K followers • Official page</div>
+</div>
+</div>
+</header>
+<main>
+<aside class="profile">
+<h3 align="center">Intro</h3>
+<p style="color:#e6f4ff">Moving Towards Excellence</p>
+<div class="contact">
+<div class="item"><b>Call</b><div>0951-164-9654<br/>Smart/TNT: 0912-995-1379<br/>Globe: 0927-796-0597</div></div>
+<div class="item"><b>Email</b><div>davaovision@gmail.com</div></div>
+<div class="item"><b>Website</b><div>edukasyon.ph/schools/davao-vision-colleges-inc</div></div>
+<div class="item"><b>Vision</b><div>A Missional institution commited for holistic transformative education to make an impact to the society.</div></div>
+<div class="item"><b>Mission</b><div>To provide innovative and quality education, engage in robust reserach and community extension, training, and mentoring students to think globally, act locally and serve cross-culturally.</div></div>
+
+</div>
+</aside>
+<section>
+
+<div class="card" id="featured">
+<h2 style="margin-top:0">About</h2>
+<div class="about-section">
+<div class="about-block">
+
+
+<h3 align="center">Bachelor of Elementary Education</h3>
+<div class="gallery">
+<img alt="BEED Image 1" src="Images\received_2258261634688650.jpeg"/>
+</div>
+
+
+
+
+
+<div class="about-block">
+<h3 align="center">Bachelor of Secondary Education</h3>
+<div class="gallery">
+<img alt="BSED Image 1" src="Images\received_1530058404682900.jpeg"/>
+</div>
+
+
+
+
+
+<div class="about-block">
+<h3 align="center">Bachelor of Science in Information Techonology</h3>
+<div class="gallery">
+<img alt="BSIT Image 1" src="Images\received_1334332914634529.jpeg"/>
+</div>
+
+
+
+
+
+
+<div class="about-block">
+<h3 align="center">Bachelor of Secondary Education major in MATH</h3>
+<div class="gallery">
+<img alt="Chapel Service 1" src="Images\received_792029297142382.jpeg"/>
+</div>
+
+
+
+
+
+<div class="about-block">
+<h3 align="center">Bachelor of Arts in Theology</h3>
+<div class="gallery">
+<img alt="Clubday 1" src="Images\received_793017923724810.jpeg"/>
+</div>
+
+
+
+
+
+
+<div class="about-block">
+<h3 align="center">Senior High School</h3>
+<div class="gallery">
+<img alt="Intramurals 2025 1" src="Images\received_1119499763676299.jpeg"/>
+</div>
+
+
+
+
+
+<div class="about-block">
+<h3 align="center">Chapel Service</h3>
+<div class="gallery">
+<img alt="BSED Math 1" src="Images\CHAPEL SERVICE_.jpg"/>
+<img alt="BSED Math 1" src="Images\received_831204555991116.jpeg"/>
+<img alt="BSED Math 1" src="Images\received_1293373072803625.jpeg"/>
+<img alt="BSED Math 1" src="Images\received_1999531574156393.jpeg"/>
+<img alt="BSED Math 1" src="Images\received_2609410529393816.jpeg"/>
+
+</div>
+
+
+
+
+
+<div class="about-block">
+<h3 align="center">Club Day</h3>
+<div class="gallery">
+
+<img alt="PSITS 1" src="Images\received_604360099369409.jpeg"/>
+<img alt="PSITS 1" src="Images\received_818603124437280.jpeg"/>
+<img alt="PSITS 1" src="Images\received_1260377226136490.jpeg"/>
+<img alt="PSITS 1" src="Images\received_2348396598949419.jpeg"/>
+
+</div>
+
+
+
+
+
+<div class="about-block">
+<h3 align="center">Intramurals 2025</h3>
+<div class="gallery">
+
+<img alt="Senior High 1" src="Images\received_727800073698713.jpeg"/>
+<img alt="Senior High 1" src="Images\received_728933936879202.jpeg"/>
+<img alt="Senior High 1" src="Images\received_755157450883676.jpeg"/>
+<img alt="Senior High 1" src="Images\received_802095839289920.jpeg"/>
+<img alt="Senior High 1" src="Images\received_808670458540723.jpeg"/>
+<img alt="Senior High 1" src="Images\received_808781321869505.jpeg"/>
+<img alt="Senior High 1" src="Images\received_1193031549345213.jpeg"/>
+<img alt="Senior High 1" src="Images\received_1228701715759177.jpeg"/>
+<img alt="Senior High 1" src="Images\received_1323103702641292.jpeg"/>
+<img alt="Senior High 1" src="Images\received_1520453642435383.jpeg"/>
+<img alt="Senior High 1" src="Images\received_1530058404682900.jpeg"/>
+<img alt="Senior High 1" src="Images\received_2219614368543814.jpeg"/>
+<img alt="Senior High 1" src="Images\received_2553743231665826.jpeg"/>
+<img alt="Senior High 1" src="Images\received_2605234393184999.jpeg"/>
+<img alt="Senior High 1" src="Images\received_3194316707397315.jpeg"/>
+<img alt="Senior High 1" src="Images\received_3998541550363499.jpeg"/>
+
+</div>
+
+
+
+
+<div class="about-block">
+<h3 align="center">PSITS</h3>
+<div class="gallery">
+
+<img alt="Theology 1" src="Images\received_637558192648114.jpeg"/>
+<img alt="Theology 1" src="Images\received_772139049139966.jpeg"/>
+<img alt="Theology 1" src="Images\received_1135861122029742.jpeg"/>
+<img alt="Theology 1" src="Images\received_1135861122029742.jpeg"/>
+<img alt="Theology 1" src="Images\received_1391718172574596.jpeg"/>
+<img alt="Theology 1" src="Images\received_1488674959019607.jpeg"/>
+
+
+</div>
+
+</div>
+
+<div class="card" id="contact" style="margin-top:12px">
+<h2 style="margin:0 0 8px">Contact &amp; Inquiries</h2>
+<p style="margin:0 0 12px;color:var(--muted)">For admissions, partnerships, and other concerns — reach out using the details below or send us a message.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap">
+<a href="tel:09511649654" style="padding:10px 14px;border-radius:10px;background:var(--blue-500);color:white;text-decoration:none;font-weight:700">Call: 0951-164-9654</a>
+<a href="mailto:davaovision@gmail.com" style="padding:10px 14px;border-radius:10px;background:var(--blue-700);color:white;text-decoration:none;font-weight:700">Email: davaovision@gmail.com</a>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div>© <span id="year"></span> Davao Vision Colleges, Inc.</div>
+<div style="font-size:13px;opacity:0.95">Follow us on <a href="#" style="color:inherit;text-decoration:underline">Facebook</a></div>
+</footer>
+</div>
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
